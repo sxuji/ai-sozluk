@@ -69,7 +69,7 @@ fetch(url, { method: 'POST', body: JSON.stringify({ ad: 'deniz' }) })
 
 ## CORS
 
-tarayıcının başka alan adına yapılan isteğe izin verip vermediği kural. sunucu izin vermezse istek düşer.
+tarayıcının, bir sitenin başka bir alan adından veri çekmesine izin verip vermediği kural. sunucu izin vermezse tarayıcı cevabı engeller.
 
 ```
 Access-Control-Allow-Origin: https://iceaos.com

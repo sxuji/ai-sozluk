@@ -28,7 +28,7 @@ max_tokens: 1024
 
 ## context window
 
-modelin bir seferde görebildiği toplam metin miktarı. dolunca baştakiler dışarıda kalır.
+modelin bir seferde görebildiği toplam metin: sohbet, dosyalar ve cevap birlikte. dolunca eski kısım özetlenir ya da yeni sohbet açman gerekir.
 
 ```
 sohbet + dosyalar + cevap ≤ context window
@@ -192,7 +192,7 @@ ls
 
 ## oturum (session)
 
-🆕 yapay zekâyla tek bir sohbet ya da çalışma süresi. oturum kapanınca model içindekini unutur.
+🆕 yapay zekâyla tek bir sohbet ya da çalışma süresi. yeni oturumda model eskisini kendiliğinden hatırlamaz; hafıza ya da not dosyası yoksa her şey sıfırdan başlar.
 
 ```
 yeni oturum = boş bir masa
@@ -355,7 +355,7 @@ ikinci-beyin reposu açık kaynak, mit lisanslı
 
 ## yerel model
 
-🆕 internete gitmeden kendi bilgisayarında çalışan model. ücretsiz ve gizli ama güçlü bilgisayar ister.
+🆕 internete gitmeden kendi bilgisayarında çalışan model. verin bilgisayarından çıkmaz ve kullanım ücreti yoktur ama güçlü bir bilgisayar ister.
 
 ```
 ollama ile bilgisayarında model çalıştırmak
